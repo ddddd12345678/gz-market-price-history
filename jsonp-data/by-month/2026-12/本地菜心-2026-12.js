@@ -1,0 +1,1 @@
+jsonp_data_by_month_2026_12_本地菜心_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "10.77"}], "urbanCity": [{"date": "2026-12-01", "price": "10.67"}], "suburbCity": [{"date": "2026-12-01", "price": "10.50"}]})
