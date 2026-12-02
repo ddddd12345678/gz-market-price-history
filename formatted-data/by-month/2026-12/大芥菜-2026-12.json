@@ -1,1 +1,1 @@
-{"wholeCity": [{"date": "2026-12-01", "price": "8.42"}], "urbanCity": [{"date": "2026-12-01", "price": "7.79"}], "suburbCity": [{"date": "2026-12-01", "price": "8.71"}]}
+{"wholeCity": [{"date": "2026-12-01", "price": "8.42"}, {"date": "2026-12-02", "price": "8.35"}], "urbanCity": [{"date": "2026-12-01", "price": "7.79"}, {"date": "2026-12-02", "price": "7.79"}], "suburbCity": [{"date": "2026-12-01", "price": "8.71"}, {"date": "2026-12-02", "price": "8.57"}]}

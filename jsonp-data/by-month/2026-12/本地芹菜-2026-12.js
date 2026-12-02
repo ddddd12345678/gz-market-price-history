@@ -1,1 +1,1 @@
-jsonp_data_by_month_2026_12_本地芹菜_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "11.94"}], "urbanCity": [{"date": "2026-12-01", "price": "12.56"}], "suburbCity": [{"date": "2026-12-01", "price": "11.63"}]})
+jsonp_data_by_month_2026_12_本地芹菜_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "11.94"}, {"date": "2026-12-02", "price": "11.88"}], "urbanCity": [{"date": "2026-12-01", "price": "12.56"}, {"date": "2026-12-02", "price": "12.56"}], "suburbCity": [{"date": "2026-12-01", "price": "11.63"}, {"date": "2026-12-02", "price": "11.63"}]})

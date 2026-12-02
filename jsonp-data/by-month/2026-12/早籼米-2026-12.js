@@ -1,1 +1,1 @@
-jsonp_data_by_month_2026_12_早籼米_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "5.83"}]})
+jsonp_data_by_month_2026_12_早籼米_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "5.83"}, {"date": "2026-12-02", "price": "5.83"}]})

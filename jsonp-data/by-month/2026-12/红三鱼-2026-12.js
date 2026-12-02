@@ -1,1 +1,1 @@
-jsonp_data_by_month_2026_12_红三鱼_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "77.33"}], "urbanCity": [{"date": "2026-12-01", "price": "72.22"}], "suburbCity": [{"date": "2026-12-01", "price": "79.00"}]})
+jsonp_data_by_month_2026_12_红三鱼_2026_12_js({"wholeCity": [{"date": "2026-12-01", "price": "77.33"}, {"date": "2026-12-02", "price": "77.60"}], "urbanCity": [{"date": "2026-12-01", "price": "72.22"}, {"date": "2026-12-02", "price": "72.22"}], "suburbCity": [{"date": "2026-12-01", "price": "79.00"}, {"date": "2026-12-02", "price": "78.71"}]})
