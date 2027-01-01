@@ -1,0 +1,1 @@
+jsonp_data_by_month_2027_01_鲜牛肉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "108.81"}], "urbanCity": [{"date": "2027-01-01", "price": "108.22"}], "suburbCity": [{"date": "2027-01-01", "price": "110.38"}]})
