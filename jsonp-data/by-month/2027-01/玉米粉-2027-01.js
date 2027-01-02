@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_玉米粉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "8.50"}]})
+jsonp_data_by_month_2027_01_玉米粉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "8.50"}, {"date": "2027-01-02", "price": "8.50"}]})

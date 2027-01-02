@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_黄鳝_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "66.42"}], "urbanCity": [{"date": "2027-01-01", "price": "69.43"}], "suburbCity": [{"date": "2027-01-01", "price": "60.14"}]})
+jsonp_data_by_month_2027_01_黄鳝_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "66.42"}, {"date": "2027-01-02", "price": "66.42"}], "urbanCity": [{"date": "2027-01-01", "price": "69.43"}, {"date": "2027-01-02", "price": "69.43"}], "suburbCity": [{"date": "2027-01-01", "price": "60.14"}, {"date": "2027-01-02", "price": "60.14"}]})

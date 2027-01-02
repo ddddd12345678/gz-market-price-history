@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_红提_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "36.00"}]})
+jsonp_data_by_month_2027_01_红提_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "36.00"}, {"date": "2027-01-02", "price": "36.00"}]})

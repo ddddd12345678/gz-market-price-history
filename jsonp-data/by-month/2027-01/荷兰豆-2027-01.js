@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_荷兰豆_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "22.44"}], "urbanCity": [{"date": "2027-01-01", "price": "21.78"}], "suburbCity": [{"date": "2027-01-01", "price": "22.29"}]})
+jsonp_data_by_month_2027_01_荷兰豆_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "22.44"}, {"date": "2027-01-02", "price": "22.44"}], "urbanCity": [{"date": "2027-01-01", "price": "21.78"}, {"date": "2027-01-02", "price": "21.78"}], "suburbCity": [{"date": "2027-01-01", "price": "22.29"}, {"date": "2027-01-02", "price": "22.86"}]})

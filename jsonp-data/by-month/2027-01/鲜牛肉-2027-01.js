@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_鲜牛肉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "108.81"}], "urbanCity": [{"date": "2027-01-01", "price": "108.22"}], "suburbCity": [{"date": "2027-01-01", "price": "110.38"}]})
+jsonp_data_by_month_2027_01_鲜牛肉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "108.81"}, {"date": "2027-01-02", "price": "108.75"}], "urbanCity": [{"date": "2027-01-01", "price": "108.22"}, {"date": "2027-01-02", "price": "108.22"}], "suburbCity": [{"date": "2027-01-01", "price": "110.38"}, {"date": "2027-01-02", "price": "110.25"}]})

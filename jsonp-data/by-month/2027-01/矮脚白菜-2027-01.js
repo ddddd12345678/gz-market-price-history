@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_矮脚白菜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "12.13"}], "urbanCity": [{"date": "2027-01-01", "price": "11.78"}], "suburbCity": [{"date": "2027-01-01", "price": "12.75"}]})
+jsonp_data_by_month_2027_01_矮脚白菜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "12.13"}, {"date": "2027-01-02", "price": "12.13"}], "urbanCity": [{"date": "2027-01-01", "price": "11.78"}, {"date": "2027-01-02", "price": "11.78"}], "suburbCity": [{"date": "2027-01-01", "price": "12.75"}, {"date": "2027-01-02", "price": "12.75"}]})

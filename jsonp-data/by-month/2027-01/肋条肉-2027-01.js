@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_肋条肉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "29.75"}], "urbanCity": [{"date": "2027-01-01", "price": "30.33"}], "suburbCity": [{"date": "2027-01-01", "price": "29.88"}]})
+jsonp_data_by_month_2027_01_肋条肉_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "29.75"}, {"date": "2027-01-02", "price": "29.81"}], "urbanCity": [{"date": "2027-01-01", "price": "30.33"}, {"date": "2027-01-02", "price": "30.33"}], "suburbCity": [{"date": "2027-01-01", "price": "29.88"}, {"date": "2027-01-02", "price": "30.00"}]})

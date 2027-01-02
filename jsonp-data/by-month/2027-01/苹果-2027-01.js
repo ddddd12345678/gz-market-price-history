@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_苹果_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "13.99"}]})
+jsonp_data_by_month_2027_01_苹果_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "13.99"}, {"date": "2027-01-02", "price": "13.99"}]})

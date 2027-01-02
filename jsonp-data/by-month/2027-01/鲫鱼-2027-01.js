@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_鲫鱼_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "29.93"}], "urbanCity": [{"date": "2027-01-01", "price": "30.86"}], "suburbCity": [{"date": "2027-01-01", "price": "28.88"}]})
+jsonp_data_by_month_2027_01_鲫鱼_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "29.93"}, {"date": "2027-01-02", "price": "29.87"}], "urbanCity": [{"date": "2027-01-01", "price": "30.86"}, {"date": "2027-01-02", "price": "30.86"}], "suburbCity": [{"date": "2027-01-01", "price": "28.88"}, {"date": "2027-01-02", "price": "28.75"}]})

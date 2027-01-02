@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_5L金龙鱼食用调和油_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "67.33"}]})
+jsonp_data_by_month_2027_01_5L金龙鱼食用调和油_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "67.33"}, {"date": "2027-01-02", "price": "67.33"}]})

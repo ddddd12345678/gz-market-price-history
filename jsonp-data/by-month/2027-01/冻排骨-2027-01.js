@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_冻排骨_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "43.27"}], "urbanCity": [{"date": "2027-01-01", "price": "46.56"}], "suburbCity": [{"date": "2027-01-01", "price": "37.13"}]})
+jsonp_data_by_month_2027_01_冻排骨_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "43.27"}, {"date": "2027-01-02", "price": "43.27"}], "urbanCity": [{"date": "2027-01-01", "price": "46.56"}, {"date": "2027-01-02", "price": "46.56"}], "suburbCity": [{"date": "2027-01-01", "price": "37.13"}, {"date": "2027-01-02", "price": "37.13"}]})

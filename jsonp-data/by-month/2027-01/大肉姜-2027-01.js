@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_大肉姜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "16.63"}], "urbanCity": [{"date": "2027-01-01", "price": "17.56"}], "suburbCity": [{"date": "2027-01-01", "price": "15.88"}]})
+jsonp_data_by_month_2027_01_大肉姜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "16.63"}, {"date": "2027-01-02", "price": "16.63"}], "urbanCity": [{"date": "2027-01-01", "price": "17.56"}, {"date": "2027-01-02", "price": "17.56"}], "suburbCity": [{"date": "2027-01-01", "price": "15.88"}, {"date": "2027-01-02", "price": "15.88"}]})

@@ -1,1 +1,1 @@
-jsonp_data_by_month_2027_01_云南小瓜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "9.50"}], "urbanCity": [{"date": "2027-01-01", "price": "9.33"}], "suburbCity": [{"date": "2027-01-01", "price": "9.43"}]})
+jsonp_data_by_month_2027_01_云南小瓜_2027_01_js({"wholeCity": [{"date": "2027-01-01", "price": "9.50"}, {"date": "2027-01-02", "price": "9.50"}], "urbanCity": [{"date": "2027-01-01", "price": "9.33"}, {"date": "2027-01-02", "price": "9.33"}], "suburbCity": [{"date": "2027-01-01", "price": "9.43"}, {"date": "2027-01-02", "price": "9.43"}]})
